@@ -1,0 +1,6 @@
+{
+  "name": "PureAir Smart AQI Analyzer",
+  "description": "Real-time air quality monitoring with AI-powered smart insights, sensor data tracking, and pollution analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
