@@ -20,9 +20,14 @@ export default defineConfig(({ mode }) => {
     },
 
     server: {
-      // HMR is disabled in AI Studio via DISABLE_HMR env var.
-      // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
+
+      host: '0.0.0.0',
+      port: process.env.PORT || 5173,
+
+      allowedHosts: [
+        'pureair-smart-aqi-analyzer.onrender.com'
+      ]
     },
 
     build: {
@@ -32,7 +37,6 @@ export default defineConfig(({ mode }) => {
         output: {
           manualChunks: {
             reactvendor: ['react', 'react-dom'],
-
             router: ['react-router-dom'],
           },
         },
